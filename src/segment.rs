@@ -47,7 +47,7 @@ pub struct ProgramHeader {
     pub p_type: u32,
     /// Offset into the ELF file where this segment begins
     pub p_offset: u64,
-    /// Virtual adress where this segment should be loaded
+    /// Virtual address where this segment should be loaded
     pub p_vaddr: u64,
     /// Physical address where this segment should be loaded
     pub p_paddr: u64,
